@@ -1,0 +1,167 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.nav{
+    height: 75px;
+}
+.nav ul{
+    display: flex;
+    align-items: center;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+}
+.nav li{
+    display: inline-block;
+}
+
+
+.nav__left{
+    float: left;
+}
+.nav__right{
+    float: right;
+}   
+
+.book_a{
+    background-color: #0070A0;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    width: 140px;
+    height: 35px;
+}
+
+.sect_2{
+    display: flex;
+    justify-content: center;
+}
+.sect_2__1{
+    display: flex;
+    flex-direction: column;
+}
+
+.sect_2__1 div{
+    text-align: center;
+}
+
+.sect_1__left, .sect_1__right{
+    display: inline-block;
+}
+
+.sect_2__2{
+    display: flex;
+    flex-direction: row;
+   
+    gap: 60px;
+}
+.sect_3{
+    display: flex;
+    flex-direction: row;
+}
+
+.sect_3__item_3, .sect_3__item_2, .sect_3__item_1{
+    width: 355px;
+    height: 250px ;
+}
+.sect_3__item_3{
+    background-color: #F7CEDC;
+}
+.sect_3__item_2{
+    background-color: #CCEFF6;
+}
+.sect_3__item_1{
+    background-color: #FAEA73;
+}
+
+.sect_4{
+    background-color: #F7F9FA;
+    padding: 80px 105px;
+}
+
+.sect_4__item_2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    vertical-align: middle;
+}
+.sect_4__item_2 div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sect_5, .sect_6{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.sect_5__item_2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 32px;
+}
+.sect_5__item_2 div{
+    width: 220px;
+    height: 218px;
+}
+
+.sect_6{
+    color: white;
+    padding: 80px 150px;
+    background-color: #0070A0;
+    gap: 185px;
+}
+.sect_6 div{
+    width: 500px;
+}
+.sect_6 a{
+    color: white;
+}
+
+.sect_7{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sect_7__item_2{
+    width: 1130px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+.sect_8{
+    background-color: #F7F9FA;
+    display: flex;
+    flex-direction: column;
+}
+.sect_8__item_2{
+    display: flex;
+    flex-direction: row;
+    width: 1130px;
+    gap: 30px;
+    height: auto;
+}
+.sect_8__item_2 div{
+    display: flex;
+    flex-direction: column;
+}
+
+.sect_9{
+    padding: 80px 155px;
+}
+
+.sect_9__item{
+    background-color: #E6F7FF;
+}
